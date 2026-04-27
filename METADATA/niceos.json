@@ -1,0 +1,106 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:adobe-type-tools:mapping-resources-pdf:*:*:*:*:*:*:*:*",
+      "reason": "github adobe-type-tools/mapping-resources-pdf"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:adobe-mappings-pdf:adobe-mappings-pdf:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "git",
+      "make"
+    ],
+    "Requires": [
+      "adobe-mappings-pdf = 20190401-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/adobe-mappings-pdf@20190401-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "2fb85ea3f75cfffa2ba8e3060616a2405642ced9fe471b4e7dbb8d8a046c6251",
+  "metadata_format": 2,
+  "package_dir": "adobe-mappings-pdf",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/adobe-mappings-pdf.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "mapping-resources-pdf-20190401.tar.gz",
+        "gost12": "56f1bc7e5835ee339a2a52f0ecec38db4725a4ee5e7f5130e96ba54d65cbb272",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "mapping-resources-pdf-20190401.tar.gz",
+        "remote_url": "https://github.com/adobe-type-tools/mapping-resources-pdf/archive/20190401.tar.gz#/mapping-resources-pdf-20190401.tar.gz",
+        "sha256": "33f00829263610fd0e73ace9a1137e109435b52ac8f94179a6476d6e784865ff",
+        "size": 1552689,
+        "token": "https://github.com/adobe-type-tools/mapping-resources-pdf/archive/20190401.tar.gz#/mapping-resources-pdf-20190401.tar.gz",
+        "wanted": "mapping-resources-pdf-20190401.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "20190401-1",
+    "gost12": "489abc03c827180083be71a0c99f9120bf943fb4cd68c290a0a5efbb14e11faa",
+    "license": "BSD-3-Clause",
+    "name_tag": "adobe-mappings-pdf",
+    "preprocessed_sha256": "3789e8f28b74768118acd7660074c03b3632394e35eec4447e1c2539a55f12f6",
+    "release": "1",
+    "sha256": "476138f0ecd2eae81950c39e6799a94228d1e8b3c310917a00551eddd6c638bd",
+    "summary": "Adobe dataset for character encoding mappings used in PDF documents",
+    "url": "https://www.adobe.com/",
+    "version": "20190401"
+  },
+  "upstream_hints": {
+    "github": [
+      "adobe-type-tools/mapping-resources-pdf"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "www.adobe.com"
+    ]
+  }
+}

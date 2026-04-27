@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.adobe.com/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "adobe-mappings-pdf",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "adobe-mappings-pdf"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "20190401-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "476138f0ecd2eae81950c39e6799a94228d1e8b3c310917a00551eddd6c638bd"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2fb85ea3f75cfffa2ba8e3060616a2405642ced9fe471b4e7dbb8d8a046c6251"
+        }
+      ],
+      "purl": "pkg:rpm/adobe-mappings-pdf@20190401-1",
+      "type": "library",
+      "version": "20190401-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "33f00829263610fd0e73ace9a1137e109435b52ac8f94179a6476d6e784865ff"
+        }
+      ],
+      "name": "mapping-resources-pdf-20190401.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/adobe-type-tools/mapping-resources-pdf/archive/20190401.tar.gz#/mapping-resources-pdf-20190401.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "mapping-resources-pdf-20190401.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.adobe.com/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "adobe-mappings-pdf",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "adobe-mappings-pdf"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "20190401-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "476138f0ecd2eae81950c39e6799a94228d1e8b3c310917a00551eddd6c638bd"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2fb85ea3f75cfffa2ba8e3060616a2405642ced9fe471b4e7dbb8d8a046c6251"
+        }
+      ],
+      "purl": "pkg:rpm/adobe-mappings-pdf@20190401-1",
+      "type": "library",
+      "version": "20190401-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
