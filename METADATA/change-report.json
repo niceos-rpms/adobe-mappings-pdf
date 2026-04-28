@@ -1,5 +1,11 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:mapping-resources-pdf-20230118.tar.gz",
+    "sources_sha256_written",
+    "sources_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "adobe-mappings-pdf",
     "package_fields": {
@@ -9,8 +15,8 @@
         "old": null
       },
       "evr": {
-        "changed": false,
-        "new": "20190401-1",
+        "changed": true,
+        "new": "20230118-1",
         "old": "20190401-1"
       },
       "name": {
@@ -24,28 +30,30 @@
         "old": "1"
       },
       "version": {
-        "changed": false,
-        "new": "20190401",
+        "changed": true,
+        "new": "20230118",
         "old": "20190401"
       }
     },
     "sources": {
-      "added": [],
+      "added": [
+        "mapping-resources-pdf-20230118.tar.gz"
+      ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 1,
       "old_total": 1,
-      "removed": [],
-      "unchanged": [
+      "removed": [
         "mapping-resources-pdf-20190401.tar.gz"
-      ]
+      ],
+      "unchanged": []
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "476138f0ecd2eae81950c39e6799a94228d1e8b3c310917a00551eddd6c638bd",
+      "changed_vs_lock": true,
+      "dst_sha256": "0229b8ace2003817b29a652e9b2ee6446565904b6d5142432c285116549a6c02",
       "exists_in_core": true,
-      "new_sha256": "476138f0ecd2eae81950c39e6799a94228d1e8b3c310917a00551eddd6c638bd",
+      "new_sha256": "0229b8ace2003817b29a652e9b2ee6446565904b6d5142432c285116549a6c02",
       "old_lock_sha256": "476138f0ecd2eae81950c39e6799a94228d1e8b3c310917a00551eddd6c638bd"
     },
     "spec_file": "adobe-mappings-pdf.spec",
@@ -59,5 +67,5 @@
   },
   "mode": "update",
   "package": "adobe-mappings-pdf",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260428T143816Z"
 }
