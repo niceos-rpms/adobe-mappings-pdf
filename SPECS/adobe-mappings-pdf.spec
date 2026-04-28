@@ -1,5 +1,5 @@
 Name:               adobe-mappings-pdf
-Version:            20190401
+Version:            20230118
 Release:            1%{?dist}
 Summary:            Adobe dataset for character encoding mappings used in PDF documents
 Summary(ru):        Набор данных от Adobe для сопоставления кодировок, используемых в PDF-документах
@@ -92,5 +92,10 @@ _EOF
 %{_rpmconfigdir}/macros.d/macros.%{name}
 
 %changelog
+* Tue Apr 28 2026 NiceOS Team <support@niceos.ru> - 20230118-1
+- EN: - Updated adobe-mappings-pdf to version 20230118 with updated Adobe-CNS1-UCS2, Adobe-GB1-UCS2, Adobe-Japan1-UCS2, and Adobe-KR-UCS2 mapping files
+- RU: - Обновлен пакет adobe-mappings-pdf до версии 20230118 с обновленными файлами сопоставления кодировок Adobe
+
+
 * Wed Jan 21 2026 NiceOS Team <niceos@ncsgp.ru> - 20190401-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
